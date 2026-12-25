@@ -173,7 +173,7 @@ It also demonstrates how Machine Learning can help estimate unemployment rates u
 
 **Mayank Ahir**
 
-Data Analyst | Business Analyst
+Data Analyst & scientist
 
 - **GitHub:** [mayankahir1717](https://github.com/mayankahir1717)
 - **LinkedIn:** [Mayank Ahir](https://linkedin.com/in/mayank-ahir-4514a537b)
